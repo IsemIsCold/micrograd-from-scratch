@@ -1,6 +1,6 @@
 ﻿# micrograd from scratch
 
-My own rebuild of Andrej Karpathy's **micrograd** (from his *Neural Networks: Zero to Hero* series), written line by line while following lecture 1 — not copy-pasted.
+An autograd engine I'm building from my own notes. I studied the ideas from Andrej Karpathy's **micrograd** lecture (*Neural Networks: Zero to Hero*), then wrote this code myself without following or copying his.
 
 Goal: understand backpropagation by building a tiny autograd engine on single numbers, then a small neural net on top of it.
 
